@@ -1,6 +1,6 @@
-# Welcome to your Expo app 👋
+# Pokedex
+A simple app to learn about Pokemons and their moves & powers.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
 
